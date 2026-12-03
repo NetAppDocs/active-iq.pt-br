@@ -1672,7 +1672,6 @@
   <block id="608a46677d36b132542feed4a0445c56" category="sidebar">Atualize o firmware dos AFF e FAS usando um pacote Ansible para usuários experientes</block>
   <block id="6b0c5ff3fb3e79b447864ea93e74e781" category="doc">Aviso de descontinuação para Máquina Virtual</block>
   <block id="84de9715d135be833103283dc9df0296" category="section-title">14 de setembro de 2026</block>
-  <block id="947172fbf1812b374d2eb98557cca1c0" category="paragraph">O recurso de Máquina Virtual será descontinuado no Digital Advisor em outubro de 2026.</block>
   <block id="e90e4fbb2da212df4de8cd0dedc1291b" category="doc">Atualização de conteúdo para o painel Value Insights Dashboard</block>
   <block id="02f407c4fd4eafd0dfba7d3e2f1c9a87" category="paragraph">Foi publicada uma atualização da documentação do Value Insights Dashboard.</block>
   <block id="c641b822e0ee57a43b3bdf613042b7de" category="inline-link-macro">como usar o painel Value Insights no Digital Advisor</block>
@@ -1692,4 +1691,5 @@
   <block id="e44972e0feb4e8ce723a5b8e319c7632" category="list-text">Instale <block ref="245307cfb046e79d0ebccdf0bb3e7396" category="inline-link-macro-rx"></block> e <block ref="335afa7963b775a01549fa6757d9b16e" category="inline-link-macro-rx"></block>.</block>
   <block id="39cfe90c31baec382584c29b304120ee" category="paragraph">Para obter mais informações sobre o comando *ansible-playbook*, consulte o <block ref="3d297fe59aeab4f52033a16e4cb1092d" category="inline-link-macro-rx"></block> e, para executar o playbook do Ansible no modo de verificação (simulação), consulte <block ref="65608cec1d866267bc1786752d36cf72" category="inline-link-macro-rx"></block>.</block>
   <block id="d285978e658e21733e1a83f07dcbabbb" category="paragraph">Para obter mais informações sobre o comando *ansible-playbook*, consulte o <block ref="3d297fe59aeab4f52033a16e4cb1092d" category="inline-link-macro-rx"></block> e, para executar o Ansible Playbook no modo de verificação (simulação), consulte <block ref="65608cec1d866267bc1786752d36cf72" category="inline-link-macro-rx"></block>.</block>
+  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">O recurso de Virtual Machine será descontinuado no Digital Advisor em janeiro de 2027.</block>
 </blocks>
